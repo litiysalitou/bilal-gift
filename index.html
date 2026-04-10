@@ -1,0 +1,1033 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Bilal 💜</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg, #2a003f, #3b0146);
+    color: white;
+    text-align: center;
+    overflow: hidden;
+}
+
+/* pages */
+.page {
+    display: none;
+    padding: 60px 20px;
+}
+
+#page1 {
+    display: block;
+}
+
+/* box */
+.box {
+    background: rgba(0,0,0,0.6);
+    padding: 25px;
+    margin: 20px auto;
+    border-radius: 20px;
+    width: 80%;
+    box-shadow: 0 0 25px #8000ff;
+}
+
+/* button */
+button {
+    padding: 12px 25px;
+    background: #8000ff;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+/* title */
+h1 {
+    color: #d580ff;
+    text-shadow: 0 0 20px #8000ff;
+}
+
+/* hearts */
+.heart {
+    position: absolute;
+    color: #c77dff;
+    animation: float 6s linear infinite;
+}
+
+@keyframes float {
+    0% {transform: translateY(100vh);}
+    100% {transform: translateY(-10vh);}
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 (START + MUSIC) -->
+<div id="page1" class="page">
+    <h1>💜 A small gift for you</h1>
+
+    <div class="box">
+        <p>Press start to begin the experience 🎧💜</p>
+
+        <button onclick="startExperience()">Start 💜</button>
+    </div>
+</div>
+
+<!-- PAGE 2 -->
+<div id="page2" class="page">
+    <h1>💜 Message 1</h1>
+
+    <div class="box">
+        <p>Hello Bilal! I hope you're doing well 💜</p>
+    </div>
+
+    <button onclick="nextPage(3)">Next ➜</button>
+</div>
+
+<!-- PAGE 3 -->
+<div id="page3" class="page">
+    <h1>💜 Message 2</h1>
+
+    <div class="box">
+        <p>
+        I made this website special for you to thank you for everything.<br><br>
+
+        Thank you for all the gifts you gave me and the sweet words you said to me.<br>
+        I really appreciate everything you do 💜<br><br>
+
+        I'm so proud of you twin, you're peak, stay goated lil good boy 😌✨
+        </p>
+    </div>
+
+    <button onclick="nextPage(4)">Next ➜</button>
+</div>
+
+<!-- PAGE 4 -->
+<div id="page4" class="page">
+    <h1>💜 Message 3</h1>
+
+    <div class="box">
+        <p>Take care... goodbye 💜</p>
+    </div>
+</div>
+
+<!-- AUDIO -->
+<audio id="music" src="song.mp3"></audio>
+
+<script>
+
+/* START EVERYTHING */
+function startExperience(){
+    let music = document.getElementById("music");
+
+    // play music first 🎧
+    music.volume = 0;
+    music.play();
+
+    // fade in sound 💜
+    let fade = setInterval(() => {
+        if(music.volume < 1){
+            music.volume += 0.05;
+        } else {
+            clearInterval(fade);
+        }
+    }, 150);
+
+    // go to first message
+    nextPage(2);
+}
+
+/* navigation */
+function nextPage(num){
+    for(let i=1;i<=4;i++){
+        document.getElementById("page"+i).style.display="none";
+    }
+    document.getElementById("page"+num).style.display="block";
+}
+
+/* hearts */
+function createHeart(){
+    let heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "💜";
+    heart.style.left = Math.random()*100 + "vw";
+    document.body.appendChild(heart);
+
+    setTimeout(()=>heart.remove(),6000);
+}
+
+setInterval(createHeart,300);
+
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Bilal 💜</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg, #2a003f, #3b0146);
+    color: white;
+    text-align: center;
+    overflow: hidden;
+}
+
+/* pages */
+.page {
+    display: none;
+    padding: 60px 20px;
+}
+
+#page1 {
+    display: block;
+}
+
+/* box */
+.box {
+    background: rgba(0,0,0,0.6);
+    padding: 25px;
+    margin: 20px auto;
+    border-radius: 20px;
+    width: 80%;
+    box-shadow: 0 0 25px #8000ff;
+}
+
+/* button */
+button {
+    padding: 12px 25px;
+    background: #8000ff;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+/* title */
+h1 {
+    color: #d580ff;
+    text-shadow: 0 0 20px #8000ff;
+}
+
+/* hearts */
+.heart {
+    position: absolute;
+    color: #c77dff;
+    animation: float 6s linear infinite;
+}
+
+@keyframes float {
+    0% {transform: translateY(100vh);}
+    100% {transform: translateY(-10vh);}
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 (START + MUSIC) -->
+<div id="page1" class="page">
+    <h1>💜 A small gift for you</h1>
+
+    <div class="box">
+        <p>Press start to begin the experience 🎧💜</p>
+
+        <button onclick="startExperience()">Start 💜</button>
+    </div>
+</div>
+
+<!-- PAGE 2 -->
+<div id="page2" class="page">
+    <h1>💜 Message 1</h1>
+
+    <div class="box">
+        <p>Hello Bilal! I hope you're doing well 💜</p>
+    </div>
+
+    <button onclick="nextPage(3)">Next ➜</button>
+</div>
+
+<!-- PAGE 3 -->
+<div id="page3" class="page">
+    <h1>💜 Message 2</h1>
+
+    <div class="box">
+        <p>
+        I made this website special for you to thank you for everything.<br><br>
+
+        Thank you for all the gifts you gave me and the sweet words you said to me.<br>
+        I really appreciate everything you do 💜<br><br>
+
+        I'm so proud of you twin, you're peak, stay goated lil good boy 😌✨
+        </p>
+    </div>
+
+    <button onclick="nextPage(4)">Next ➜</button>
+</div>
+
+<!-- PAGE 4 -->
+<div id="page4" class="page">
+    <h1>💜 Message 3</h1>
+
+    <div class="box">
+        <p>Take care... goodbye 💜</p>
+    </div>
+</div>
+
+<!-- AUDIO -->
+<audio id="music" src="song.mp3"></audio>
+
+<script>
+
+/* START EVERYTHING */
+function startExperience(){
+    let music = document.getElementById("music");
+
+    // play music first 🎧
+    music.volume = 0;
+    music.play();
+
+    // fade in sound 💜
+    let fade = setInterval(() => {
+        if(music.volume < 1){
+            music.volume += 0.05;
+        } else {
+            clearInterval(fade);
+        }
+    }, 150);
+
+    // go to first message
+    nextPage(2);
+}
+
+/* navigation */
+function nextPage(num){
+    for(let i=1;i<=4;i++){
+        document.getElementById("page"+i).style.display="none";
+    }
+    document.getElementById("page"+num).style.display="block";
+}
+
+/* hearts */
+function createHeart(){
+    let heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "💜";
+    heart.style.left = Math.random()*100 + "vw";
+    document.body.appendChild(heart);
+
+    setTimeout(()=>heart.remove(),6000);
+}
+
+setInterval(createHeart,300);
+
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Bilal 💜</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg, #2a003f, #3b0146);
+    color: white;
+    text-align: center;
+    overflow: hidden;
+}
+
+/* pages */
+.page {
+    display: none;
+    padding: 60px 20px;
+}
+
+#page1 {
+    display: block;
+}
+
+/* box */
+.box {
+    background: rgba(0,0,0,0.6);
+    padding: 25px;
+    margin: 20px auto;
+    border-radius: 20px;
+    width: 80%;
+    box-shadow: 0 0 25px #8000ff;
+}
+
+/* button */
+button {
+    padding: 12px 25px;
+    background: #8000ff;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+/* title */
+h1 {
+    color: #d580ff;
+    text-shadow: 0 0 20px #8000ff;
+}
+
+/* hearts */
+.heart {
+    position: absolute;
+    color: #c77dff;
+    animation: float 6s linear infinite;
+}
+
+@keyframes float {
+    0% {transform: translateY(100vh);}
+    100% {transform: translateY(-10vh);}
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 (START + MUSIC) -->
+<div id="page1" class="page">
+    <h1>💜 A small gift for you</h1>
+
+    <div class="box">
+        <p>Press start to begin the experience 🎧💜</p>
+
+        <button onclick="startExperience()">Start 💜</button>
+    </div>
+</div>
+
+<!-- PAGE 2 -->
+<div id="page2" class="page">
+    <h1>💜 Message 1</h1>
+
+    <div class="box">
+        <p>Hello Bilal! I hope you're doing well 💜</p>
+    </div>
+
+    <button onclick="nextPage(3)">Next ➜</button>
+</div>
+
+<!-- PAGE 3 -->
+<div id="page3" class="page">
+    <h1>💜 Message 2</h1>
+
+    <div class="box">
+        <p>
+        I made this website special for you to thank you for everything.<br><br>
+
+        Thank you for all the gifts you gave me and the sweet words you said to me.<br>
+        I really appreciate everything you do 💜<br><br>
+
+        I'm so proud of you twin, you're peak, stay goated lil good boy 😌✨
+        </p>
+    </div>
+
+    <button onclick="nextPage(4)">Next ➜</button>
+</div>
+
+<!-- PAGE 4 -->
+<div id="page4" class="page">
+    <h1>💜 Message 3</h1>
+
+    <div class="box">
+        <p>Take care... goodbye 💜</p>
+    </div>
+</div>
+
+<!-- AUDIO -->
+<audio id="music" src="song.mp3"></audio>
+
+<script>
+
+/* START EVERYTHING */
+function startExperience(){
+    let music = document.getElementById("music");
+
+    // play music first 🎧
+    music.volume = 0;
+    music.play();
+
+    // fade in sound 💜
+    let fade = setInterval(() => {
+        if(music.volume < 1){
+            music.volume += 0.05;
+        } else {
+            clearInterval(fade);
+        }
+    }, 150);
+
+    // go to first message
+    nextPage(2);
+}
+
+/* navigation */
+function nextPage(num){
+    for(let i=1;i<=4;i++){
+        document.getElementById("page"+i).style.display="none";
+    }
+    document.getElementById("page"+num).style.display="block";
+}
+
+/* hearts */
+function createHeart(){
+    let heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "💜";
+    heart.style.left = Math.random()*100 + "vw";
+    document.body.appendChild(heart);
+
+    setTimeout(()=>heart.remove(),6000);
+}
+
+setInterval(createHeart,300);
+
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Bilal 💜</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg, #2a003f, #3b0146);
+    color: white;
+    text-align: center;
+    overflow: hidden;
+}
+
+/* pages */
+.page {
+    display: none;
+    padding: 60px 20px;
+}
+
+#page1 {
+    display: block;
+}
+
+/* box */
+.box {
+    background: rgba(0,0,0,0.6);
+    padding: 25px;
+    margin: 20px auto;
+    border-radius: 20px;
+    width: 80%;
+    box-shadow: 0 0 25px #8000ff;
+}
+
+/* button */
+button {
+    padding: 12px 25px;
+    background: #8000ff;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+/* title */
+h1 {
+    color: #d580ff;
+    text-shadow: 0 0 20px #8000ff;
+}
+
+/* hearts */
+.heart {
+    position: absolute;
+    color: #c77dff;
+    animation: float 6s linear infinite;
+}
+
+@keyframes float {
+    0% {transform: translateY(100vh);}
+    100% {transform: translateY(-10vh);}
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 (START + MUSIC) -->
+<div id="page1" class="page">
+    <h1>💜 A small gift for you</h1>
+
+    <div class="box">
+        <p>Press start to begin the experience 🎧💜</p>
+
+        <button onclick="startExperience()">Start 💜</button>
+    </div>
+</div>
+
+<!-- PAGE 2 -->
+<div id="page2" class="page">
+    <h1>💜 Message 1</h1>
+
+    <div class="box">
+        <p>Hello Bilal! I hope you're doing well 💜</p>
+    </div>
+
+    <button onclick="nextPage(3)">Next ➜</button>
+</div>
+
+<!-- PAGE 3 -->
+<div id="page3" class="page">
+    <h1>💜 Message 2</h1>
+
+    <div class="box">
+        <p>
+        I made this website special for you to thank you for everything.<br><br>
+
+        Thank you for all the gifts you gave me and the sweet words you said to me.<br>
+        I really appreciate everything you do 💜<br><br>
+
+        I'm so proud of you twin, you're peak, stay goated lil good boy 😌✨
+        </p>
+    </div>
+
+    <button onclick="nextPage(4)">Next ➜</button>
+</div>
+
+<!-- PAGE 4 -->
+<div id="page4" class="page">
+    <h1>💜 Message 3</h1>
+
+    <div class="box">
+        <p>Take care... goodbye 💜</p>
+    </div>
+</div>
+
+<!-- AUDIO -->
+<audio id="music" src="song.mp3"></audio>
+
+<script>
+
+/* START EVERYTHING */
+function startExperience(){
+    let music = document.getElementById("music");
+
+    // play music first 🎧
+    music.volume = 0;
+    music.play();
+
+    // fade in sound 💜
+    let fade = setInterval(() => {
+        if(music.volume < 1){
+            music.volume += 0.05;
+        } else {
+            clearInterval(fade);
+        }
+    }, 150);
+
+    // go to first message
+    nextPage(2);
+}
+
+/* navigation */
+function nextPage(num){
+    for(let i=1;i<=4;i++){
+        document.getElementById("page"+i).style.display="none";
+    }
+    document.getElementById("page"+num).style.display="block";
+}
+
+/* hearts */
+function createHeart(){
+    let heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "💜";
+    heart.style.left = Math.random()*100 + "vw";
+    document.body.appendChild(heart);
+
+    setTimeout(()=>heart.remove(),6000);
+}
+
+setInterval(createHeart,300);
+
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Bilal 💜</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg, #2a003f, #3b0146);
+    color: white;
+    text-align: center;
+    overflow: hidden;
+}
+
+/* pages */
+.page {
+    display: none;
+    padding: 60px 20px;
+}
+
+#page1 {
+    display: block;
+}
+
+/* box */
+.box {
+    background: rgba(0,0,0,0.6);
+    padding: 25px;
+    margin: 20px auto;
+    border-radius: 20px;
+    width: 80%;
+    box-shadow: 0 0 25px #8000ff;
+}
+
+/* button */
+button {
+    padding: 12px 25px;
+    background: #8000ff;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+/* title */
+h1 {
+    color: #d580ff;
+    text-shadow: 0 0 20px #8000ff;
+}
+
+/* hearts */
+.heart {
+    position: absolute;
+    color: #c77dff;
+    animation: float 6s linear infinite;
+}
+
+@keyframes float {
+    0% {transform: translateY(100vh);}
+    100% {transform: translateY(-10vh);}
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 (START + MUSIC) -->
+<div id="page1" class="page">
+    <h1>💜 A small gift for you</h1>
+
+    <div class="box">
+        <p>Press start to begin the experience 🎧💜</p>
+
+        <button onclick="startExperience()">Start 💜</button>
+    </div>
+</div>
+
+<!-- PAGE 2 -->
+<div id="page2" class="page">
+    <h1>💜 Message 1</h1>
+
+    <div class="box">
+        <p>Hello Bilal! I hope you're doing well 💜</p>
+    </div>
+
+    <button onclick="nextPage(3)">Next ➜</button>
+</div>
+
+<!-- PAGE 3 -->
+<div id="page3" class="page">
+    <h1>💜 Message 2</h1>
+
+    <div class="box">
+        <p>
+        I made this website special for you to thank you for everything.<br><br>
+
+        Thank you for all the gifts you gave me and the sweet words you said to me.<br>
+        I really appreciate everything you do 💜<br><br>
+
+        I'm so proud of you twin, you're peak, stay goated lil good boy 😌✨
+        </p>
+    </div>
+
+    <button onclick="nextPage(4)">Next ➜</button>
+</div>
+
+<!-- PAGE 4 -->
+<div id="page4" class="page">
+    <h1>💜 Message 3</h1>
+
+    <div class="box">
+        <p>Take care... goodbye 💜</p>
+    </div>
+</div>
+
+<!-- AUDIO -->
+<audio id="music" src="song.mp3"></audio>
+
+<script>
+
+/* START EVERYTHING */
+function startExperience(){
+    let music = document.getElementById("music");
+
+    // play music first 🎧
+    music.volume = 0;
+    music.play();
+
+    // fade in sound 💜
+    let fade = setInterval(() => {
+        if(music.volume < 1){
+            music.volume += 0.05;
+        } else {
+            clearInterval(fade);
+        }
+    }, 150);
+
+    // go to first message
+    nextPage(2);
+}
+
+/* navigation */
+function nextPage(num){
+    for(let i=1;i<=4;i++){
+        document.getElementById("page"+i).style.display="none";
+    }
+    document.getElementById("page"+num).style.display="block";
+}
+
+/* hearts */
+function createHeart(){
+    let heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "💜";
+    heart.style.left = Math.random()*100 + "vw";
+    document.body.appendChild(heart);
+
+    setTimeout(()=>heart.remove(),6000);
+}
+
+setInterval(createHeart,300);
+
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Bilal 💜</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg, #2a003f, #3b0146);
+    color: white;
+    text-align: center;
+    overflow: hidden;
+}
+
+/* pages */
+.page {
+    display: none;
+    padding: 60px 20px;
+}
+
+#page1 {
+    display: block;
+}
+
+/* box */
+.box {
+    background: rgba(0,0,0,0.6);
+    padding: 25px;
+    margin: 20px auto;
+    border-radius: 20px;
+    width: 80%;
+    box-shadow: 0 0 25px #8000ff;
+}
+
+/* button */
+button {
+    padding: 12px 25px;
+    background: #8000ff;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+/* title */
+h1 {
+    color: #d580ff;
+    text-shadow: 0 0 20px #8000ff;
+}
+
+/* hearts */
+.heart {
+    position: absolute;
+    color: #c77dff;
+    animation: float 6s linear infinite;
+}
+
+@keyframes float {
+    0% {transform: translateY(100vh);}
+    100% {transform: translateY(-10vh);}
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 (START + MUSIC) -->
+<div id="page1" class="page">
+    <h1>💜 A small gift for you</h1>
+
+    <div class="box">
+        <p>Press start to begin the experience 🎧💜</p>
+
+        <button onclick="startExperience()">Start 💜</button>
+    </div>
+</div>
+
+<!-- PAGE 2 -->
+<div id="page2" class="page">
+    <h1>💜 Message 1</h1>
+
+    <div class="box">
+        <p>Hello Bilal! I hope you're doing well 💜</p>
+    </div>
+
+    <button onclick="nextPage(3)">Next ➜</button>
+</div>
+
+<!-- PAGE 3 -->
+<div id="page3" class="page">
+    <h1>💜 Message 2</h1>
+
+    <div class="box">
+        <p>
+        I made this website special for you to thank you for everything.<br><br>
+
+        Thank you for all the gifts you gave me and the sweet words you said to me.<br>
+        I really appreciate everything you do 💜<br><br>
+
+        I'm so proud of you twin, you're peak, stay goated lil good boy 😌✨
+        </p>
+    </div>
+
+    <button onclick="nextPage(4)">Next ➜</button>
+</div>
+
+<!-- PAGE 4 -->
+<div id="page4" class="page">
+    <h1>💜 Message 3</h1>
+
+    <div class="box">
+        <p>Take care... goodbye 💜</p>
+    </div>
+</div>
+
+<!-- AUDIO -->
+<audio id="music" src="song.mp3"></audio>
+
+<script>
+
+/* START EVERYTHING */
+function startExperience(){
+    let music = document.getElementById("music");
+
+    // play music first 🎧
+    music.volume = 0;
+    music.play();
+
+    // fade in sound 💜
+    let fade = setInterval(() => {
+        if(music.volume < 1){
+            music.volume += 0.05;
+        } else {
+            clearInterval(fade);
+        }
+    }, 150);
+
+    // go to first message
+    nextPage(2);
+}
+
+/* navigation */
+function nextPage(num){
+    for(let i=1;i<=4;i++){
+        document.getElementById("page"+i).style.display="none";
+    }
+    document.getElementById("page"+num).style.display="block";
+}
+
+/* hearts */
+function createHeart(){
+    let heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "💜";
+    heart.style.left = Math.random()*100 + "vw";
+    document.body.appendChild(heart);
+
+    setTimeout(()=>heart.remove(),6000);
+}
+
+setInterval(createHeart,300);
+
+</script>
+
+</body>
+</html>
